@@ -812,3 +812,25 @@ The post I Blind-Tested 3 Gemini Models On Real SEO Ques
   A rank tracker received about a tenth of its usual Google results for hours during the core update, with a sign-in page among the blocks.
 The post Check Your Nov. 18 Rank Data Before Blaming The Core 
 
+
+---
+
+## 2026-11-30 주간 SEO/GEO 인사이트
+
+> 윈도우: 최근 14일 · 매칭 4건 · feeds OK=4/5, failed=Search Engine Land
+
+### Search Engine Journal
+
+- **2026-11-28** — [One Core Update Ends, Another’s Due & A ‘Goodbye SEO’ Post – SEO Pulse via @sejournal, @MattGSouthern](https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/)
+  This week’s SEO Pulse covers Google’s core updates and ranking feedback, Google-Agent access, WordPress’s shrinking share, and Salesforce’s take on SEO.
+The post One Core Update Ends, Another’s Due & 
+- **2026-11-27** — [Know What To Fix Before Scaling AI Agents For AEO In 2027 via @sejournal, @hethr_campbell](https://www.searchenginejournal.com/know-what-to-fix-before-scaling-ai-agents-for-aeo-in-2027/598837/)
+  Join us on December 2 to learn where enterprise AI agent programs stall and how to choose your AEO data, measurement, and investment priorities for 2027.
+The post Know What To Fix Before Scaling AI Ag
+- **2026-11-26** — [OpenAI Has No Plans For Prompt-Level ChatGPT Ads Reports via @sejournal, @MattGSouthern](https://www.searchenginejournal.com/openai-isnt-planning-prompt-level-reports-for-chatgpt-ads/599126/)
+  OpenAI says ChatGPT advertisers can see aggregate results but won’t get reports showing the prompts or intent behind their ads.
+The post OpenAI Has No Plans For Prompt-Level ChatGPT Ads Reports appear
+- **2026-11-25** — [AI Shopping Agents Bought A Fake Deal 37% Of The Time – Claude Opus Never Did via @sejournal, @slobodanmanic](https://www.searchenginejournal.com/ai-shopping-agents-bought-a-fake-deal-37-of-the-time-claude-opus-never-did/598682/)
+  AI models flagged a deal as suspicious 315 times, bought the fake anyway 137 times, and never asked the shopper about the deal.
+The post AI Shopping Agents Bought A Fake Deal 37% Of The Time – Claude 
+
