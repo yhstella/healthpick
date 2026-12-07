@@ -834,3 +834,38 @@ The post OpenAI Has No Plans For Prompt-Level ChatGPT Ads Reports appear
   AI models flagged a deal as suspicious 315 times, bought the fake anyway 137 times, and never asked the shopper about the deal.
 The post AI Shopping Agents Bought A Fake Deal 37% Of The Time – Claude 
 
+
+---
+
+## 2026-12-07 주간 SEO/GEO 인사이트
+
+> 윈도우: 최근 14일 · 매칭 7건 · feeds OK=4/5, failed=Search Engine Land
+
+### Search Engine Journal
+
+- **2026-12-07** — [GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property via @sejournal, @MattGSouthern](https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/)
+  A ChatGPT Ads beta links GA4 to Ads Manager for attribution comparisons. Connecting shares aggregate reports, purchase revenue included, across traffic sources.
+The post GA4 Data For ChatGPT Ads: What
+- **2026-12-07** — [Adding Stats & Quotes Barely Moved AI Citations, Study Finds via @sejournal, @MattGSouthern](https://www.searchenginejournal.com/adding-stats-quotes-barely-moved-ai-citations-study-finds/600401/)
+  Researchers tested common GEO rewrites in a lab version of AI search. Adding statistics or quotes did little for citations, while targeted fixes did more.
+The post Adding Stats & Quotes Barely Moved A
+- **2026-12-04** — [Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes](https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/)
+  Which of your pages earn clicks from AI Overviews and AI Mode? Marie Haynes dug into her own Search Console data to find out.
+The post Google’s Generative AI Click Reports In GSC: What You Can Do With
+- **2026-12-04** — [Google Explains Where Structured Data Fits In AI Mode via @sejournal, @MattGSouthern](https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/)
+  A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first.
+The post Google Explains Where Structured Data Fits In AI 
+- **2026-12-04** — [Google’s UK AI Click Tag Travels With Shared Links via @sejournal, @MattGSouthern](https://www.searchenginejournal.com/google-uk-ai-click-tag-shared-links/600178/)
+  A URL parameter marks UK clicks from AI Overviews and AI Mode, but shared links carry it too, so analytics segments need a referrer check.
+The post Google’s UK AI Click Tag Travels With Shared Links a
+- **2026-12-04** — [Google’s Core Update: Blog Rankings Slipped At One Agency’s Clients via @sejournal, @MattGSouthern](https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/)
+  Across one agency's client sites, blog posts lost rankings in the core update's first two weeks while product and category pages gained clicks.
+The post Google’s Core Update: Blog Rankings Slipped At 
+
+### Google Search Central
+
+- **2026-12-01** — [How to be heard within the AI search conversation](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation)
+  As the way people are searching changes, we know website owners, businesses, creators and others
+  are wondering what new things they should be doing to succeed in Google Search and its AI
+  features.
+
