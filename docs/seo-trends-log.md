@@ -869,3 +869,42 @@ The post Google’s Core Update: Blog Rankings Slipped At
   are wondering what new things they should be doing to succeed in Google Search and its AI
   features.
 
+
+---
+
+## 2026-12-15 주간 SEO/GEO 인사이트
+
+> 윈도우: 최근 14일 · 매칭 9건 · feeds OK=4/5, failed=Search Engine Land
+
+### Search Engine Journal
+
+- **2026-12-14** — [State Of Agentic AEO For 2027: What’s Scaling & What’s Stalling via @sejournal, @hethr_campbell](https://www.searchenginejournal.com/state-of-agentic-aeo-for-2027-whats-scaling-whats-stalling-recap/600026/)
+  A weekly search report can save time without showing who made a buyer’s shortlist. Conductor’s Shannon Vize & AJ Kieffer explained which signals filled gaps.
+The post State Of Agentic AEO For 2027: Wh
+- **2026-12-14** — [Google AI Mode Got 2027 Ad Forecasts Mostly Right – The Misses Matter For PPC Budgets via @sejournal, @gregjarboe](https://www.searchenginejournal.com/google-ai-mode-got-2027-ad-forecasts-mostly-right/601049/)
+  Google AI Mode misses context in the ad forecasts that can change how much of your 2027 PPC budget you put toward testing AI search.
+The post Google AI Mode Got 2027 Ad Forecasts Mostly Right – The Mi
+- **2026-12-14** — [Dark Traffic Test: GA4 Gave Claude, Slack & Vimeo No Referral Credit via @sejournal, @MattGSouthern](https://www.searchenginejournal.com/dark-traffic-test-ga4-claude-slack-vimeo/601568/)
+  A controlled test found GA4 showed many sessions as direct or unknown and never credited one AI assistant or several other platforms.
+The post Dark Traffic Test: GA4 Gave Claude, Slack & Vimeo No Refe
+- **2026-12-14** — [The Tracking Gaps And Pitfalls Of GEO: GA4 Missed 18 Of 24 Clicks From AI Assistants via @sejournal, @andrealpar](https://www.searchenginejournal.com/the-tracking-gaps-and-pitfalls-of-geo-ga4-missed-18-of-24-clicks-from-ai-assistants/599199/)
+  AI clicks can hide in GA4 Direct, as a controlled test of ChatGPT, Claude, Gemini, Copilot and Codex across web, desktop and iPhone apps shows.
+The post The Tracking Gaps And Pitfalls Of GEO: GA4 Miss
+- **2026-12-11** — [Publisher Traffic During Google’s November Core Update – U.K. State Of Publishing 2026](https://www.searchenginejournal.com/publisher-traffic-during-googles-november-core-update-u-k-state-of-publishing-2026/600763/)
+  Fifty-two U.K. publishers recorded 972 million visits in November. Regional news sites fell 7.4%, digital publishers rose 8.2%, and Google's core update rolled out mid-month.
+The post Publisher Traffi
+- **2026-12-11** — [Google Business Profile Vs. ChatGPT Business Hub – Ratings, Access & Reporting Compared via @sejournal, @lorenbaker](https://www.searchenginejournal.com/google-business-profile-vs-chatgpt-business-hub-what-changes/597852/)
+  ChatGPT lets businesses claim a profile. Here's what a team can adapt from Google and how to report both sets of numbers side by side.
+The post Google Business Profile Vs. ChatGPT Business Hub – Ratin
+- **2026-12-11** — [AI Overview & AI Mode Clicks Now Show Up In GA4 & Search Console API via @sejournal, @MattGSouthern](https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/)
+  A new Analytics report and an API update bring AI Overviews and AI Mode clicks, impressions and CTR into reporting outside Search Console.
+The post AI Overview & AI Mode Clicks Now Show Up In GA4 & Se
+- **2026-12-10** — [Gemini In Chrome Skills Add Reference Files And Automatic Use via @sejournal, @MattGSouthern](https://www.searchenginejournal.com/google-gemini-chrome-apply-saved-skills/600939/)
+  Google is rolling out skills updates in Gemini in Chrome that add reference files, chat-built skills and automatic use when a skill fits the task.
+The post Gemini In Chrome Skills Add Reference Files 
+
+### Ahrefs Blog
+
+- **2026-12-08** — [How to Get Cited by ChatGPT (Based on Our Data)](https://ahrefs.com/blog/how-to-get-cited-by-chatgpt/)
+  But getting cited can feel like a bit of a lottery, because ChatGPT is a black box. Even OpenAI’s Business Hub, the closest thing ChatGPT has to Search Console, only shows totals for your whole site: 
+
