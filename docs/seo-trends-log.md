@@ -908,3 +908,33 @@ The post Gemini In Chrome Skills Add Reference Files
 - **2026-12-08** — [How to Get Cited by ChatGPT (Based on Our Data)](https://ahrefs.com/blog/how-to-get-cited-by-chatgpt/)
   But getting cited can feel like a bit of a lottery, because ChatGPT is a black box. Even OpenAI’s Business Hub, the closest thing ChatGPT has to Search Console, only shows totals for your whole site: 
 
+
+---
+
+## 2026-12-21 주간 SEO/GEO 인사이트
+
+> 윈도우: 최근 14일 · 매칭 6건 · feeds OK=4/5, failed=Search Engine Land
+
+### Search Engine Journal
+
+- **2026-12-19** — [Fake Dates, Two Core Updates & A Rank Check Wall – SEO Pulse via @sejournal, @MattGSouthern](https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/)
+  Google's December core update finished Dec. 18 with January's already announced, AI search clicks reach GA4, and a sign-in page cuts off some rank checks.
+The post Fake Dates, Two Core Updates & A Ran
+- **2026-12-18** — [Google’s December 2026 Core Update Finishes Rolling Out via @sejournal, @MattGSouthern](https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/)
+  Google's December core update is done. The nearest full weeks on either side of the rollout fall on holidays, and the feedback hashtag is posted.
+The post Google’s December 2026 Core Update Finishes R
+- **2026-12-17** — [What To Keep & Drop In AI Search For 2027 – Google, ChatGPT & Agents via @sejournal, @MattGSouthern](https://www.searchenginejournal.com/what-to-keep-drop-in-ai-search-for-2027-google-chatgpt-agents/601602/)
+  SEJ panelists sort this year's AI search changes into what to keep and drop next year, from tracking and ads to agents and brand pages.
+The post What To Keep & Drop In AI Search For 2027 – Google, Cha
+- **2026-12-16** — [Google Announces January Core Update With December’s Still Rolling Out via @sejournal, @MattGSouthern](https://www.searchenginejournal.com/google-january-2027-core-update/601905/)
+  Google has scheduled its next core update before the current rollout ends. The next one focuses on how Google evaluates content, including freshness.
+The post Google Announces January Core Update With
+- **2026-12-16** — [Google’s December Core Update Rolling Out. It Started On Dec. 2 via @sejournal, @MattGSouthern](https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/)
+  Google says its latest core update has been rolling out since early December and may take up to three weeks to finish.
+The post Google’s December Core Update Rolling Out. It Started On Dec. 2 appeared
+
+### Ahrefs Blog
+
+- **2026-12-08** — [How to Get Cited by ChatGPT (Based on Our Data)](https://ahrefs.com/blog/how-to-get-cited-by-chatgpt/)
+  But getting cited can feel like a bit of a lottery, because ChatGPT is a black box. Even OpenAI’s Business Hub, the closest thing ChatGPT has to Search Console, only shows totals for your whole site: 
+
